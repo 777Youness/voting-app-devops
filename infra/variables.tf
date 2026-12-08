@@ -20,3 +20,9 @@ variable "public_key_path" {
   type        = string
   default     = "~/.ssh/voting-app.pub"
 }
+
+variable "github_repo" {
+  description = "GitHub repo allowed to deploy (owner/name, exact casing)"
+  type        = string
+  default     = "777Youness/voting-app-devops"
+}

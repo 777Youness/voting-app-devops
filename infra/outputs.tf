@@ -13,3 +13,7 @@ output "vote_url" {
 output "result_url" {
   value = "http://${aws_instance.k3s.public_ip}:31001"
 }
+
+output "github_deploy_role_arn" {
+  value = aws_iam_role.github_deploy.arn
+}
