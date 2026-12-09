@@ -1,6 +1,5 @@
 # voting-app-devops
 
-[![CI/CD](https://github.com/777Youness/voting-app-devops/actions/workflows/ci.yml/badge.svg)](https://github.com/777Youness/voting-app-devops/actions/workflows/ci.yml)
 
 End-to-end DevOps project: a 5-service microservices application packaged with **Docker**, orchestrated with **Kubernetes**, deployed on **AWS** with **Terraform**, and shipped automatically by a **GitHub Actions CI/CD pipeline** that uses **OIDC** and **AWS Systems Manager**, with no stored credentials and no inbound deployment port.
 
